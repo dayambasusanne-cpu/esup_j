@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filières</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="image/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+ <header class="main-header">
+      <div class="logo">
+        <img src="image/logo.png" alt="logo-Esup">
+            <div>
+             <h1>Esup-Jeunesse</h1>
+            </div>
+       </div>
+
+  <!-- Bouton burger -->
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="mainNav" id="mainNav">
+    <a href="index.html">Accueil</a>
+    <a class="active" href="filières.html">filières</a>
+    <a href="enseignants.html">Enseignants</a>
+    <a href="contact.html">Contact</a>
+    <a href="emploie.html">Emploie du temps</a>
+  </nav>
+</header>
+
+<section class="page-intro">
+  <h2>Choisissez votre parcours</h2>
+</section>
+
+<section class="filieres-grid">
+  <p>Saisissez un mot-clé pour filtrer (ex. “travaux publics”, “hydrologie”, “construction”).</p>
+  <div class="filter-bar">
+    <input id="filieresSearch" type="search" placeholder="Rechercher une filière..." />
+    <select id="durationFilter" aria-label="Filtrer par durée">
+      <option value="">Durée (toutes)</option>
+      <option value="3 ans">3 ans</option>
+      <option value="2 ans">2 ans</option>
+    </select>
+    <button class="btn-secondary" id="resetFilieres">Réinitialiser</button>
+  </div>
+
+  <h2>Filières du Département Génie Civil - ESUP Jeunesse</h2>
+
+    <div data-duration="" class="grid">
+  <div class="filiere dark-blue" data-duration="3 ans">
+    <div class="icon">🎓</div>
+    <h3>Ingénierie des Structures</h3>
+    <p>Conception et calcul d’ouvrages résistants : bâtiments, ponts, charpentes métalliques.</p>
+    <p><strong>Durée :</strong> 3 ans</p>
+    <p><strong>Débouchés :</strong> Ingénieur en bureau d’études, chef de projet construction, expert en structures.</p>
+  </div>
+
+  <div class="filiere dark-blue" data-duration="3 ans">
+    <div class="icon">🎓</div>
+    <h3>Topographie et Géomatique</h3>
+    <p>Maîtrise des techniques de mesure, cartographie et modélisation du territoire.</p>
+    <p><strong>Durée :</strong> 3 ans</p>
+    <p><strong>Débouchés :</strong> Géomètre, cartographe, spécialiste SIG, topographe en entreprise.</p>
+  </div>
+
+  <div class="filiere blue" data-duration="3 ans">
+    <div class="icon">🎓</div>
+    <h3>Hydraulique et Environnement</h3>
+    <p>Gestion des réseaux d’eau, assainissement et protection environnementale.</p>
+    <p><strong>Durée :</strong> 3 ans</p>
+    <p><strong>Débouchés :</strong> Ingénieur hydraulicien, responsable assainissement, consultant en environnement.</p>
+  </div>
+
+  <div class="filiere blue" data-duration="3 ans">
+    <div class="icon">🎓</div>
+    <h3>Géotechnique</h3>
+    <p>Étude des sols, fondations, stabilité des terrains et ouvrages enterrés.</p>
+    <p><strong>Durée :</strong> 3 ans</p>
+    <p><strong>Débouchés :</strong> Ingénieur géotechnicien, expert en fondations, responsable études de sol.</p>
+  </div>
+
+  <div class="filiere blue" data-duration="2 ans">
+    <div class="icon">🎓</div>
+    <h3>BTP (Bâtiment et Travaux Publics)</h3>
+    <p>Exécution et gestion de chantiers, techniques de construction et suivi de projets.</p>
+    <p><strong>Durée :</strong> 2 ans</p>
+    <p><strong>Débouchés :</strong> Conducteur de travaux, chef de chantier, technicien BTP.</p>
+  </div>
+
+  <div class="filiere blue" data-duration="2 ans">
+    <div class="icon">🎓</div>
+    <h3>Matériaux et Durabilité</h3>
+    <p>Choix, test et optimisation des matériaux pour des constructions durables.</p>
+    <p><strong>Durée :</strong> 2 ans</p>
+    <p><strong>Débouchés :</strong> Responsable qualité matériaux, ingénieur durabilité, technicien laboratoire.</p>
+  </div>
+
+  <div class="filiere dark-blue" data-duration="2 ans">
+    <div class="icon">🎓</div>
+    <h3>Gestion de Projets</h3>
+    <p>Planification, coordination et pilotage de projets de construction.</p>
+    <p><strong>Durée :</strong> 2 ans</p>
+    <p><strong>Débouchés :</strong> Chef de projet, coordinateur de chantier, consultant en management de projets.</p>
+  </div>
+
+  <div class="filiere blue" data-duration="2 ans">
+    <div class="icon">🎓</div>
+    <h3>Maintenance des Infrastructures</h3>
+    <p>Inspection, entretien et réhabilitation des ouvrages existants.</p>
+    <p><strong>Durée :</strong> 2 ans</p>
+    <p><strong>Débouchés :</strong> Responsable maintenance, technicien infrastructures, ingénieur réhabilitation.</p>
+  </div>
+</div>
+   
+  
+</section>
+
+<section class="stats-section">
+  <h2 class="stats-title">Les chiffres clés de l'Esup-Jeunesse</h2>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon">📅</div>
+      <div class="stat-label">Créée en</div>
+      <div class="stat-value">2006</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🎓</div>
+      <div class="stat-label">Diplômes CAMES</div>
+      <div class="stat-value">13</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">📚</div>
+      <div class="stat-label">Filières</div>
+      <div class="stat-value">12</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">👩‍🎓</div>
+      <div class="stat-label">Étudiants diplômés</div>
+      <div class="stat-value">7300</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>À propos du département</h3>
+      <p>
+        Le département Génie Civil de l’ESUP-Jeunesse forme des ingénieurs compétents, engagés pour le développement durable du Burkina Faso et ouverts à l’innovation internationale.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Liens utiles</h3>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="filières.html">Nos Filières</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Actualités</h3>
+      <ul>
+        <li>📢 Signature d’un partenariat avec l’Ordre des Ingénieurs du Burkina</li>
+        <li>🎓 Immersion des étudiants en chantier à Ziniaré</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Contactez-nous</h3>
+      <p>📞 +226 70 00 00 00</p>
+      <p>📧 geniecivil@esupjeunesse.bf</p>
+      <p>📍 Campus ESUP, Ouagadougou</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Script externe -->
+<script src="js/script.js"></script>
+</body>
+</html>

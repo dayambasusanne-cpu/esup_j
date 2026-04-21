@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+ <header class="main-header">
+      <div class="logo">
+        <img src="image/logo.png" alt="logo-Esup">
+            <div>
+             <h1>Esup-Jeunesse</h1>
+            </div>
+       </div>
+   
+  <!-- Bouton burger -->
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="mainNav" id="mainNav">
+    <a class="active" href="index.html">Accueil</a>
+    <a href="filières.html">filières</a>
+    <a href="enseignants.html">Enseignants</a>
+    <a href="contact.html">Contact</a>
+    <a href="emploie.html">Emploie du temps</a>
+  </nav>
+
+  <div id="clockContainer">
+    <h2 id="currentTime"></h2>
+    <p id="timeMessage"></p>
+  </div>
+</header>
+
+<main>
+ <section class="hero">
+      <div class="hero-contain">
+        <h1 id="greeting"> Département GENIE CIVIL</h1>
+         <div class="cta-group">
+          <a class="btn-primary" href="filières.html">Voir les filières</a>
+          <a class="btn-secondary" href="contact.html">Nous contacter</a>
+        </div>
+      </div> 
+ </section>
+</main>
+
+<section class="filieres">
+  <h2>Toutes les filières en Génie Civil - ESUP Jeunesse</h2>
+  <nav class="filtre-menu">
+    <button class="active"><a href="filières.html">TOUTES</a></button>
+    <button> 🏗️ BTP</button>
+    <button>🗺️Topographie</button>
+    <button> 🌊 Hydraulique</button>
+    <button>🪓Géotechnique</button>
+    <button>📊Structures</button>
+    <input type="text" placeholder="Rechercher une filière 🔍">
+  </nav>
+
+  <!-- annonce -->
+  <section class="banner">
+        <p class="important">❗ ❗ ❗ IMPORTANT</p>
+        <div class="banner-top-border"></div>
+        <div class="banner-content">
+          <div class="text">
+             <h2> 📢À propos de la rentrée 2025-2026</h2>
+              <p>Les dossiers de candidature sont recevables du <strong>7 octobre 2025</strong> jusqu’à <strong>mi-mars 2026</strong>.</p>
+              <p>Veuillez parcourir les informations dans le menu du site pour découvrir nos offres.</p>
+          </div>
+        </div>
+        <div class="banner-bottom-border"></div>
+  </section>
+</section>
+
+<section class="esup-promo">
+  <h2>Pourquoi Rejoindre La Grande Famille ESUP Jeunesse ?</h2>
+  <div class="esup-banner">
+    <img src="image/img-diplome.jpg" alt="Affiche ESUP Jeunesse – 5 bonnes raisons" />
+    <div class="esup-text">
+      <h3>ESUP Jeunesse – Département Génie Civil</h3>
+      <ul>
+        <li>1. Une formation d’excellence en ingénierie</li>
+        <li>2. Des diplômes reconnus au niveau national et international</li>
+        <li>3. Un encadrement pédagogique rigoureux et bienveillant</li>
+        <li>4. Des projets concrets et innovants dès la première année</li>
+        <li>5. Une communauté dynamique, solidaire et ambitieuse</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="partners-section">
+  <h2>NOS PARTENAIRES</h2>
+  <p class="partners-desc">
+    L'ESUP-JEUNESSE développe des partenariats avec des ordres de métiers, des entreprises et des universités pour renforcer la formation professionnelle et favoriser l'insertion des étudiants.
+  </p>
+
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <img src="image/ENTP.png" alt="ENTP" />
+      <img src="image/ESSAKANE.png" alt="IAMGOLD Corporation" />
+      <img src="image/UO2.jpg" alt="Thomas Sankara" />
+      <img src="image/MONTPELLIER.png" alt="MONTPELLIER">
+      <img src="image/UNZ.png" alt="Université Norbert ZONGO" />
+      <img src="image/UNIVERSITE_THIES.png" alt="UNIVERSITE_THIES">
+      <img src="image/WaterAid.jpg" alt="WaterAid">
+      <img src="image/UNIVERSITE_HASSAN2.png" alt="UNIVERSITE_HASSAN2">
+      <img src="image/INSTITUT_POLYTECHNIQUE_PANAFRICAIN.png" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="stats-section">
+    <h2 class="stats-title">Les chiffres clés de l'Esup-Jeunesse</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">📅</div>
+        <div class="stat-label">Créée en</div>
+        <div class="stat-value">2006</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">🎓</div>
+        <div class="stat-label">Diplômes CAMES</div>
+        <div class="stat-value">13</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">📚</div>
+        <div class="stat-label">Filières</div>
+        <div class="stat-value">12</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">👩‍🎓</div>
+        <div class="stat-label">Étudiants diplômés</div>
+        <div class="stat-value">7300</div>
+      </div>
+    </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>À propos du département</h3>
+      <p>
+        Le département Génie Civil de l’ESUP-Jeunesse forme des ingénieurs compétents, engagés pour le développement durable du Burkina Faso et ouverts à l’innovation internationale.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Liens utiles</h3>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="filières.html">Nos Filières</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Actualités</h3>
+      <ul>
+        <li>📢 Signature d’un partenariat avec l’Ordre des Ingénieurs du Burkina</li>
+        <li>🎓 Immersion des étudiants en chantier à Ziniaré</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Contactez-nous</h3>
+      <p>📞 +226 70 00 00 00</p>
+      <p>📧 geniecivil@esupjeunesse.bf</p>
+      <p>📍 Campus ESUP, Ouagadougou</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Script externe -->
+<script src="js/script.js"></script>
+</body>
+</html>

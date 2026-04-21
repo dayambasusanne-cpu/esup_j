@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="image/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header class="main-header">
+  <div class="brand">
+    <img src="image/logo.png" alt="logo-Esup">
+    <div>
+      <h1>Esup-Jeunesse</h1>
+    </div>
+  </div>
+
+  <!-- Bouton burger -->
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="mainNav" id="mainNav">
+    <a href="index.html">Accueil</a>
+    <a href="filières.html">filières</a>
+    <a href="enseignants.html">Enseignants</a>
+    <a class="active" href="contact.html">Contact</a>
+    <a href="emploie.html">Emploi du temps</a>
+  </nav>
+</header>
+
+<section class="page-intro">
+  <h2>Contactez-nous</h2>
+  <p>Remplissez tous les champs ci-dessous.</p>
+</section>
+
+<section>
+  <form id="contactForm" novalidate>
+    <div class="form-row">
+      <label for="name">Nom et Prénom(s)</label>
+      <input type="text" id="name" name="name" placeholder="Votre nom et prénom(s) complet" required />
+      <p class="error" id="error-name" aria-live="polite"></p>
+    </div>
+
+    <div class="form-row">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="exemple@esup.bf" required />
+      <p class="error" id="error-email" aria-live="polite"></p>
+    </div>
+
+    <div class="form-row">
+      <label for="subject">Sujet</label>
+      <input type="text" id="subject" name="subject" placeholder="Sujet du message" required />
+      <p class="error" id="error-subject" aria-live="polite"></p>
+    </div>
+
+    <div class="form-row">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" placeholder="Votre message..." required></textarea>
+      <p class="error" id="error-message" aria-live="polite"></p>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-primary">Envoyer</button>
+      <button type="reset" class="btn-secondary">Effacer</button>
+    </div>
+    <p id="formStatus" class="form-status" aria-live="polite"></p>
+  </form>
+</section>
+
+<section class="cta-banner fade-in">
+  <div class="cta-content">
+    <h2>Êtes-vous prêt(e) à rejoindre <span>l'ESUP JEUNESSE</span> ?</h2>
+    <p>
+      Inscrivez-vous dès maintenant pour construire votre parcours dans une filière d’avenir à l’ESUP Jeunesse, là où l’excellence académique rencontre la pratique professionnelle !<br>
+      🎓 Premier établissement d’enseignement supérieur certifié <strong>#ISO21001</strong> au Burkina Faso.
+    </p>
+    <div class="cta-buttons">
+      <a href="filières.html" class="btn-primary">Découvrez nos formations</a>
+      <a href="contact.html" class="btn-highlight">Inscrivez-vous maintenant !</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>À propos du département</h3>
+      <p>
+        Le département Génie Civil de l’ESUP-Jeunesse forme des ingénieurs compétents, engagés pour le développement durable du Burkina Faso et ouverts à l’innovation internationale.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Liens utiles</h3>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="filières.html">Nos Filières</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Actualités</h3>
+      <ul>
+        <li>📢 Signature d’un partenariat avec l’Ordre des Ingénieurs du Burkina</li>
+        <li>🎓 Immersion des étudiants en chantier à Ziniaré</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Contactez-nous</h3>
+      <p>📞 +226 70 00 00 00</p>
+      <p>📧 geniecivil@esupjeunesse.bf</p>
+      <p>📍 Campus ESUP, Ouagadougou</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Script externe -->
+<script src="js/script.js"></script>
+</body>
+</html>
